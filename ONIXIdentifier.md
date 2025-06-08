@@ -10,8 +10,9 @@
 </xs:element>
 ```
 
+| | |
+|-|-|
 | ![ONIXAddresseeIdentifier](.attachments/ONIXAddresseeIdentifier.png) | ![ONIXAgentIdentifier](.attachments/ONIXAgentIdentifier.png) |
-|--- |--- |
 | ![ONIXCollectionIdentifier](.attachments/ONIXCollectionIdentifier.png) | ![ONIXConferenceSponsorIdentifier](.attachments/ONIXConferenceSponsorIdentifier.png) |
 | ![ONIXCopyrightOwnerIdentifier](.attachments/ONIXCopyrightOwnerIdentifier.png) | ![ONIXImprintIdentifier](.attachments/ONIXImprintIdentifier.png) |
 | ![ONIXLocationIdentifier](.attachments/ONIXLocationIdentifier.png) | ![ONIXNameIdentifier](.attachments/ONIXNameIdentifier.png) |

@@ -10,7 +10,6 @@
 </xs:element>
 ```
 
-|  |  |
-|- |- |
+| | |
+|-|-|
 | ![ONIXResourceFeature](.attachments/ONIXResourceFeature.png) | ![ONIXResourceVersionFeature](.attachments/ONIXResourceVersionFeature.png) |
-|  |  |
